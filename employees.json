@@ -1,0 +1,10 @@
+[
+    {
+        "emp_id": "123",
+        "name": "shafna",
+        "position": "manager",
+        "department": "cse",
+        "salary": 50000.0,
+        "joining_date": "23-4-2025"
+    }
+]
